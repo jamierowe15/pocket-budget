@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 <div align="center">
 
 # 💸 Pocket Budget
@@ -90,3 +92,20 @@ No Mac? Every push is built and tested on GitHub's Macs: see the Actions tab.
 *All data stays on the device. Demo data only.*
 
 </div>
+
+<!-- polish:roadmap -->
+## 🗺️ Roadmap
+
+- [ ] Home-screen widgets and offline mode
+- [ ] UI tests on more device sizes
+- [ ] English and French localization
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Jamie Rowe
+
+<!-- polish:footer:start -->
+---
+
+<p align="center">Built by <a href="https://github.com/jamierowe15">Jamie Rowe</a> · <a href="https://github.com/jamierowe15?tab=repositories">More projects</a> · <a href="#readme-top">Back to top ↑</a></p>
+<!-- polish:footer:end -->
