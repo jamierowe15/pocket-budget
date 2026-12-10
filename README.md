@@ -93,6 +93,21 @@ No Mac? Every push is built and tested on GitHub's Macs: see the Actions tab.
 
 </div>
 
+<!-- polish:diagram -->
+## 🏗️ Architecture diagram
+
+```mermaid
+flowchart LR
+  UI["SwiftUI: Expenses, Budgets, Insights"] --> VM["Observable models"]
+  VM --> REPO["ExpenseRepository"]
+  REPO --> SD[("SwiftData on device")]
+  KIT["BudgetKit package: budget math"] -.-> VM
+  WID["Home + Lock Screen widget"] --> SD
+  SIRI["Siri / Shortcuts intent"] --> REPO
+  UI --> CH["Swift Charts"]
+  UI --> CSV[/"CSV export"/]
+```
+
 <!-- polish:roadmap -->
 ## 🗺️ Roadmap
 
