@@ -1,6 +1,6 @@
 # How this lab maps to the job posting
 
-TD Mobile Software Engineer I (iOS), req. R_1520654. This is the third of my iOS labs, after
+Mobile Software Engineer I (iOS). This is the third of my iOS labs, after
 [Maple Wallet](https://github.com/jamierowe15/maple-wallet) and [Loonie Rates](https://github.com/jamierowe15/loonie-rates).
 
 | Posting requirement | Evidence here |
